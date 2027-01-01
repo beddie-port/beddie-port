@@ -1,0 +1,1 @@
+Install beddie-port - Beddie 2.5 - 6 ve 8 GB ekran kartlari icin D3D12 uyumluluk katmani + launcher | D3D12 compatibility layer & launcher for 6 and 8 GB GPUs (GPL-3.0)
